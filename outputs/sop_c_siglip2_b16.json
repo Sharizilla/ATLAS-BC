@@ -1,0 +1,228 @@
+{
+  "benchmark": "sop_c_siglip2_b16",
+  "model_type": "siglip",
+  "num_gallery": 49381,
+  "num_queries": 11317,
+  "num_stream": 11317,
+  "lr": 5e-05,
+  "stream_steps": 177,
+  "stream_pair_cos_start": 0.999963641166687,
+  "stream_pair_cos_end": 0.559843122959137,
+  "elapsed_sec": 400.0,
+  "peak_vram_mb": 3263.6,
+  "folding_diagnostics": {
+    "valid_charts": 8.0,
+    "raw_pair_cos": 0.5279340147972107,
+    "global_polar_cos": 0.8506942391395569,
+    "oracle_piecewise_cos": 0.8913409887106372,
+    "nonrigid_cos_gap": 0.040646749571080276,
+    "anisotropy_sigma_rot": 0.6293848203948172
+  },
+  "i2i_query_to_legacy_t20": {
+    "source_only_eta0": {
+      "R@1": 51.559600600865956,
+      "R@5": 66.79331978439515,
+      "R@10": 72.7401254749492,
+      "mAP": 36.63585305877548
+    },
+    "oracle_reindexed_t_vs_t": {
+      "R@1": 55.8982062384024,
+      "R@5": 70.31015286736768,
+      "R@10": 75.2849695148891,
+      "mAP": 40.68460632173208
+    },
+    "nocomp_zt_vs_z0": {
+      "R@1": 41.32720685694088,
+      "R@5": 57.921710700715735,
+      "R@10": 65.08792082707431,
+      "mAP": 31.181454909209112
+    },
+    "global_m1": {
+      "R@1": 54.03375452858531,
+      "R@5": 69.81532208182381,
+      "R@10": 75.41751347530264,
+      "mAP": 40.54656292088748
+    },
+    "global_affine": {
+      "R@1": 49.597949986745604,
+      "R@5": 64.6902889458337,
+      "R@10": 70.58407705222233,
+      "mAP": 35.52503933847145
+    },
+    "global_affine_adjoint": {
+      "R@1": 41.29186180083061,
+      "R@5": 57.58593266766811,
+      "R@10": 63.36484934169833,
+      "mAP": 31.07105697371613
+    },
+    "drift_adapter_mlp": {
+      "R@1": 43.45674648758505,
+      "R@5": 58.11610850932226,
+      "R@10": 64.39869223292392,
+      "mAP": 30.836574372084854
+    },
+    "naive_piecewise": {
+      "R@1": 54.758328178845986,
+      "R@5": 70.42502429972608,
+      "R@10": 76.01837942917734,
+      "mAP": 41.328106329320356
+    },
+    "atlas_shrinkage_polar": {
+      "R@1": 56.260493063532735,
+      "R@5": 71.821154016082,
+      "R@10": 77.16709375276133,
+      "mAP": 42.19277710462508
+    },
+    "atlas_fullpolar_cond": {
+      "R@1": 53.4063797826279,
+      "R@5": 68.36617478130246,
+      "R@10": 73.98603870283644,
+      "mAP": 38.73916434516984
+    },
+    "atlas_fullpolar_cond_adjoint": {
+      "R@1": 52.69947866042237,
+      "R@5": 68.88751435892904,
+      "R@10": 74.49854201643545,
+      "mAP": 39.74059983762718
+    },
+    "atlas_fullpolar_unclamped": {
+      "R@1": 50.79968189449501,
+      "R@5": 65.76831315719714,
+      "R@10": 71.41468587081383,
+      "mAP": 36.43339358844911
+    },
+    "atlas_fullpolar_unclamped_adjoint": {
+      "R@1": 42.493593708580015,
+      "R@5": 58.964389855968896,
+      "R@10": 64.91119554652293,
+      "mAP": 32.039270909144136
+    }
+  },
+  "i2i_legacy_to_current_02t": {
+    "global_m1": {
+      "R@1": 54.03375452858531,
+      "R@5": 69.81532208182381,
+      "R@10": 75.41751347530264,
+      "mAP": 40.54662615648057
+    },
+    "global_affine": {
+      "R@1": 48.979411504815765,
+      "R@5": 64.31032959264823,
+      "R@10": 69.92135725015463,
+      "mAP": 36.079612860696905
+    },
+    "drift_adapter_mlp": {
+      "R@1": 41.32720685694088,
+      "R@5": 57.921710700715735,
+      "R@10": 65.08792082707431,
+      "mAP": 31.181454909209112
+    },
+    "naive_piecewise": {
+      "R@1": 51.471237960590265,
+      "R@5": 67.07608023327737,
+      "R@10": 72.70478041883891,
+      "mAP": 37.74814534926779
+    },
+    "atlas_shrinkage_polar": {
+      "R@1": 54.86436334717681,
+      "R@5": 70.10691879473359,
+      "R@10": 75.27613325086153,
+      "mAP": 40.741630635771784
+    },
+    "atlas_fullpolar_cond": {
+      "R@1": 54.758328178845986,
+      "R@5": 70.03622868251303,
+      "R@10": 75.45285853141291,
+      "mAP": 40.89565356312639
+    },
+    "atlas_fullpolar_unclamped": {
+      "R@1": 50.340196165061414,
+      "R@5": 65.67995051692145,
+      "R@10": 71.26446938234514,
+      "mAP": 37.26843896029726
+    }
+  },
+  "boundary_tearing": {
+    "global_m1": {
+      "align_pair_cos": 0.780014157295227,
+      "within_chart_cos_err": 0.3049759268760681,
+      "cross_chart_cos_err": 0.38926777243614197,
+      "cross_chart_p95_err": 0.5649117231369019,
+      "boundary_tearing_ratio": 1.2763885216236337
+    },
+    "global_affine": {
+      "align_pair_cos": 0.9485895037651062,
+      "within_chart_cos_err": 0.03737141564488411,
+      "cross_chart_cos_err": 0.03371017426252365,
+      "cross_chart_p95_err": 0.08666685223579407,
+      "boundary_tearing_ratio": 0.9020309688787062
+    },
+    "drift_adapter_mlp": {
+      "align_pair_cos": 0.9265856742858887,
+      "within_chart_cos_err": 0.08082537353038788,
+      "cross_chart_cos_err": 0.08149194717407227,
+      "cross_chart_p95_err": 0.15796376764774323,
+      "boundary_tearing_ratio": 1.0082470839857458
+    },
+    "naive_piecewise": {
+      "align_pair_cos": 0.7943368554115295,
+      "within_chart_cos_err": 0.29799845814704895,
+      "cross_chart_cos_err": 0.3413442373275757,
+      "cross_chart_p95_err": 0.47610539197921753,
+      "boundary_tearing_ratio": 1.145456387425795
+    },
+    "atlas_shrinkage_polar": {
+      "align_pair_cos": 0.814369261264801,
+      "within_chart_cos_err": 0.2941237986087799,
+      "cross_chart_cos_err": 0.3465353846549988,
+      "cross_chart_p95_err": 0.49635234475135803,
+      "boundary_tearing_ratio": 1.178195665546713
+    },
+    "atlas_fullpolar_cond": {
+      "align_pair_cos": 0.9383957386016846,
+      "within_chart_cos_err": 0.049626585096120834,
+      "cross_chart_cos_err": 0.058972012251615524,
+      "cross_chart_p95_err": 0.12017358839511871,
+      "boundary_tearing_ratio": 1.1883149351782658
+    },
+    "atlas_fullpolar_unclamped": {
+      "align_pair_cos": 0.9470468759536743,
+      "within_chart_cos_err": 0.03356574848294258,
+      "cross_chart_cos_err": 0.030693575739860535,
+      "cross_chart_p95_err": 0.07843586057424545,
+      "boundary_tearing_ratio": 0.914431440593627
+    }
+  },
+  "atlas_fullpolar_cond_diagnostics": {
+    "global_cond_02t": 3.0,
+    "global_cond_t20": 6.000000476837158,
+    "gamma": 0.65,
+    "kappa_max": 3.0,
+    "mean_local_dev_rms": 0.05154058083638227,
+    "max_local_dev_spec": 0.4344252347946167,
+    "max_local_dev_spec_t20": 0.32219022512435913,
+    "max_pairwise_chart_diff_spec": 0.45044460892677307,
+    "max_pairwise_chart_diff_spec_t20": 0.2472074329853058,
+    "cone_mean_norm": 0.7552940249443054,
+    "local_displacement_lipschitz_upper_bound": 11.478976365781575,
+    "local_lipschitz_uncentered_bound": 3.137092888355255,
+    "local_lipschitz_upper_bound": 12.478976365781575,
+    "composed_t02_lipschitz_upper_bound": 24.83235107897151,
+    "composed_q_adj_lipschitz_upper_bound": 356.8085929078535,
+    "composed_t20_lipschitz_upper_bound": 62.50722214928503
+  },
+  "run_meta": {
+    "timestamp_utc": "2026-12-11T09:03:55+00:00",
+    "git_commit": "54844fe",
+    "seed": 42,
+    "cmd": "run_extended_benchmarks.py --blocks sop --no-tqdm",
+    "python_version": "3.11.14",
+    "torch_version": "2.9.1+cu130",
+    "cuda_version": "13.0",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_power_limit_w": 270.0,
+    "gpu_max_sm_clock_mhz": 2130,
+    "gpu_app_sm_clock_mhz": null,
+    "gpu_current_sm_clock_mhz": 1650
+  }
+}

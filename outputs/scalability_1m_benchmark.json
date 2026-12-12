@@ -1,0 +1,500 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 3090",
+  "part_a_latency_memory_grid": {
+    "d512": {
+      "global_m1": {
+        "update_b64_ms": 49.3049,
+        "query_b1_us": 144.5,
+        "query_b64_per_q_us": 2.26,
+        "state_mb": 2.0
+      },
+      "drift_adapter_mlp": {
+        "update_b64_ms": 4.1936,
+        "query_b1_us": 187.4,
+        "query_b64_per_q_us": 2.93,
+        "state_mb": 1.005
+      },
+      "atlas_bc_by_M": {
+        "1": {
+          "update_b64_ms": 124.2142,
+          "update_b64_p95_ms": 126.7312,
+          "adjoint_b1_us": 198.2,
+          "adjoint_b64_per_q_us": 3.12,
+          "pullback_b64_per_q_us": 2.95,
+          "state_mb": 13.004
+        },
+        "4": {
+          "update_b64_ms": 131.4775,
+          "update_b64_p95_ms": 133.6377,
+          "adjoint_b1_us": 209.6,
+          "adjoint_b64_per_q_us": 4.04,
+          "pullback_b64_per_q_us": 3.82,
+          "state_mb": 31.01
+        },
+        "8": {
+          "update_b64_ms": 138.284,
+          "update_b64_p95_ms": 140.6527,
+          "adjoint_b1_us": 213.1,
+          "adjoint_b64_per_q_us": 4.07,
+          "pullback_b64_per_q_us": 3.88,
+          "state_mb": 55.018
+        },
+        "16": {
+          "update_b64_ms": 152.4834,
+          "update_b64_p95_ms": 154.7708,
+          "adjoint_b1_us": 214.6,
+          "adjoint_b64_per_q_us": 4.11,
+          "pullback_b64_per_q_us": 3.95,
+          "state_mb": 103.033
+        },
+        "32": {
+          "update_b64_ms": 182.0241,
+          "update_b64_p95_ms": 184.839,
+          "adjoint_b1_us": 223.6,
+          "adjoint_b64_per_q_us": 5.21,
+          "pullback_b64_per_q_us": 5.07,
+          "state_mb": 199.064
+        }
+      }
+    },
+    "d768": {
+      "global_m1": {
+        "update_b64_ms": 87.6071,
+        "query_b1_us": 227.4,
+        "query_b64_per_q_us": 3.58,
+        "state_mb": 4.5
+      },
+      "drift_adapter_mlp": {
+        "update_b64_ms": 4.3068,
+        "query_b1_us": 279.2,
+        "query_b64_per_q_us": 4.4,
+        "state_mb": 1.507
+      },
+      "atlas_bc_by_M": {
+        "1": {
+          "update_b64_ms": 187.4735,
+          "update_b64_p95_ms": 190.8235,
+          "adjoint_b1_us": 264.2,
+          "adjoint_b64_per_q_us": 4.27,
+          "pullback_b64_per_q_us": 4.03,
+          "state_mb": 29.256
+        },
+        "4": {
+          "update_b64_ms": 205.923,
+          "update_b64_p95_ms": 209.1595,
+          "adjoint_b1_us": 268.0,
+          "adjoint_b64_per_q_us": 5.42,
+          "pullback_b64_per_q_us": 5.11,
+          "state_mb": 69.765
+        },
+        "8": {
+          "update_b64_ms": 227.5865,
+          "update_b64_p95_ms": 231.4194,
+          "adjoint_b1_us": 268.9,
+          "adjoint_b64_per_q_us": 5.56,
+          "pullback_b64_per_q_us": 5.18,
+          "state_mb": 123.776
+        },
+        "16": {
+          "update_b64_ms": 276.8733,
+          "update_b64_p95_ms": 280.0933,
+          "adjoint_b1_us": 284.8,
+          "adjoint_b64_per_q_us": 7.1,
+          "pullback_b64_per_q_us": 6.76,
+          "state_mb": 231.8
+        },
+        "32": {
+          "update_b64_ms": 364.5216,
+          "update_b64_p95_ms": 368.6579,
+          "adjoint_b1_us": 335.1,
+          "adjoint_b64_per_q_us": 8.96,
+          "pullback_b64_per_q_us": 8.72,
+          "state_mb": 447.847
+        }
+      }
+    },
+    "d1024": {
+      "global_m1": {
+        "update_b64_ms": 144.4061,
+        "query_b1_us": 223.5,
+        "query_b64_per_q_us": 3.51,
+        "state_mb": 8.0
+      },
+      "drift_adapter_mlp": {
+        "update_b64_ms": 5.0746,
+        "query_b1_us": 283.4,
+        "query_b64_per_q_us": 4.41,
+        "state_mb": 2.009
+      },
+      "atlas_bc_by_M": {
+        "1": {
+          "update_b64_ms": 551.5781,
+          "update_b64_p95_ms": 577.9065,
+          "adjoint_b1_us": 261.7,
+          "adjoint_b64_per_q_us": 4.2,
+          "pullback_b64_per_q_us": 4.06,
+          "state_mb": 52.008
+        },
+        "4": {
+          "update_b64_ms": 597.6362,
+          "update_b64_p95_ms": 624.0734,
+          "adjoint_b1_us": 264.0,
+          "adjoint_b64_per_q_us": 6.02,
+          "pullback_b64_per_q_us": 5.76,
+          "state_mb": 124.02
+        },
+        "8": {
+          "update_b64_ms": 643.8585,
+          "update_b64_p95_ms": 670.2781,
+          "adjoint_b1_us": 279.0,
+          "adjoint_b64_per_q_us": 6.18,
+          "pullback_b64_per_q_us": 5.86,
+          "state_mb": 220.035
+        },
+        "16": {
+          "update_b64_ms": 740.4431,
+          "update_b64_p95_ms": 767.5684,
+          "adjoint_b1_us": 319.1,
+          "adjoint_b64_per_q_us": 8.27,
+          "pullback_b64_per_q_us": 7.99,
+          "state_mb": 412.066
+        },
+        "32": {
+          "update_b64_ms": 934.4997,
+          "update_b64_p95_ms": 959.9769,
+          "adjoint_b1_us": 395.4,
+          "adjoint_b64_per_q_us": 12.41,
+          "pullback_b64_per_q_us": 12.31,
+          "state_mb": 796.129
+        }
+      }
+    }
+  },
+  "part_a_peak_vram_mb": 2275.7,
+  "part_b_1m_end_to_end": {
+    "reindex_cost_clip_b16": {
+      "measured_gpu_throughput_imgs_per_sec": 1188.6,
+      "full_1m_reindex_gpu_sec": 841.3,
+      "full_1m_reindex_gpu_min": 14.02,
+      "atlas_bc_reindex_sec": 0.0
+    },
+    "index_1m_d512_fp16": {
+      "index_vram_mb": 976.6,
+      "atlas_state_vram_mb": 55.02,
+      "b1_scan_only_ms": 1.3198,
+      "b1_atlas_proj_ms": 0.2164,
+      "b1_e2e_ms": 1.5573,
+      "b1_overhead_pct": 16.4,
+      "b64_scan_only_ms": 2.5801,
+      "b64_atlas_proj_ms": 0.2693,
+      "b64_e2e_ms": 2.7992,
+      "b64_qps": 22863.7,
+      "b64_overhead_pct": 10.44
+    },
+    "index_1m_d768_fp16": {
+      "index_vram_mb": 1464.8,
+      "atlas_state_vram_mb": 123.78,
+      "b64_scan_only_ms": 3.2885,
+      "b64_atlas_proj_ms": 0.3662,
+      "b64_overhead_pct": 11.14
+    },
+    "accuracy_1m_cone_matched_domainnet": {
+      "source_only_eta0": {
+        "R@1": 59.67,
+        "R@5": 75.15,
+        "R@10": 80.22,
+        "mAP@100": 25.43
+      },
+      "nocomp_zt_vs_G0": {
+        "R@1": 72.29,
+        "R@5": 77.02,
+        "R@10": 78.84,
+        "mAP@100": 58.8
+      },
+      "global_m1_rigid": {
+        "R@1": 74.1,
+        "R@5": 79.23,
+        "R@10": 81.32,
+        "mAP@100": 60.55
+      },
+      "drift_adapter_mlp": {
+        "R@1": 59.39,
+        "R@5": 73.28,
+        "R@10": 78.02,
+        "mAP@100": 26.61
+      },
+      "atlas_bc_adjoint": {
+        "R@1": 74.21,
+        "R@5": 79.28,
+        "R@10": 81.16,
+        "mAP@100": 62.46
+      },
+      "oracle_reindexed_1m": {
+        "R@1": 74.55,
+        "R@5": 81.21,
+        "R@10": 82.7,
+        "mAP@100": 65.93
+      }
+    }
+  },
+  "part_c_real_faiss_ann": {
+    "available": true,
+    "faiss_version": "1.16.1",
+    "omp_threads": 20,
+    "num_vectors": 1000000,
+    "dim": 512,
+    "indices": {
+      "ivf1024_flat": {
+        "factory": "IVF1024,Flat",
+        "nprobe": 32,
+        "ef_search": null,
+        "build_sec": 6.21,
+        "est_index_mem_mb": 1953.1,
+        "b1_search_ms": 3.006,
+        "b64_search_ms": 51.077,
+        "b64_qps": 1253.0,
+        "methods": {
+          "source_only_eta0": {
+            "R@1": 55.48,
+            "R@5": 70.19,
+            "R@10": 75.1,
+            "mAP@100": 15.68,
+            "ann_recall_at_10_vs_exact": 72.53
+          },
+          "nocomp_zt_vs_G0": {
+            "R@1": 65.29,
+            "R@5": 70.96,
+            "R@10": 73.28,
+            "mAP@100": 25.85,
+            "ann_recall_at_10_vs_exact": 46.72
+          },
+          "global_m1_rigid": {
+            "R@1": 72.73,
+            "R@5": 78.07,
+            "R@10": 80.55,
+            "mAP@100": 40.61,
+            "ann_recall_at_10_vs_exact": 73.19
+          },
+          "drift_adapter_mlp": {
+            "R@1": 56.42,
+            "R@5": 69.04,
+            "R@10": 73.17,
+            "mAP@100": 16.62,
+            "ann_recall_at_10_vs_exact": 73.43
+          },
+          "atlas_bc_adjoint": {
+            "R@1": 72.51,
+            "R@5": 78.13,
+            "R@10": 79.72,
+            "mAP@100": 37.12,
+            "ann_recall_at_10_vs_exact": 63.26
+          }
+        }
+      },
+      "ivf1024_flat_np128": {
+        "factory": "IVF1024,Flat",
+        "nprobe": 128,
+        "ef_search": null,
+        "build_sec": 6.21,
+        "est_index_mem_mb": 1953.1,
+        "b1_search_ms": 12.35,
+        "b64_search_ms": 233.079,
+        "b64_qps": 274.6,
+        "methods": {
+          "source_only_eta0": {
+            "R@1": 58.73,
+            "R@5": 74.6,
+            "R@10": 78.95,
+            "mAP@100": 22.45,
+            "ann_recall_at_10_vs_exact": 94.1
+          },
+          "nocomp_zt_vs_G0": {
+            "R@1": 72.01,
+            "R@5": 76.8,
+            "R@10": 78.62,
+            "mAP@100": 47.51,
+            "ann_recall_at_10_vs_exact": 82.4
+          },
+          "global_m1_rigid": {
+            "R@1": 73.99,
+            "R@5": 78.84,
+            "R@10": 80.99,
+            "mAP@100": 55.19,
+            "ann_recall_at_10_vs_exact": 94.08
+          },
+          "drift_adapter_mlp": {
+            "R@1": 58.9,
+            "R@5": 72.67,
+            "R@10": 77.58,
+            "mAP@100": 23.44,
+            "ann_recall_at_10_vs_exact": 94.58
+          },
+          "atlas_bc_adjoint": {
+            "R@1": 73.94,
+            "R@5": 78.95,
+            "R@10": 80.77,
+            "mAP@100": 55.31,
+            "ann_recall_at_10_vs_exact": 90.47
+          }
+        }
+      },
+      "ivf1024_pq64": {
+        "factory": "IVF1024,PQ64",
+        "nprobe": 32,
+        "ef_search": null,
+        "build_sec": 26.0,
+        "est_index_mem_mb": 61.0,
+        "b1_search_ms": 0.809,
+        "b64_search_ms": 15.011,
+        "b64_qps": 4263.5,
+        "methods": {
+          "source_only_eta0": {
+            "R@1": 52.07,
+            "R@5": 65.95,
+            "R@10": 69.75,
+            "mAP@100": 12.56,
+            "ann_recall_at_10_vs_exact": 53.23
+          },
+          "nocomp_zt_vs_G0": {
+            "R@1": 64.35,
+            "R@5": 69.92,
+            "R@10": 72.34,
+            "mAP@100": 24.96,
+            "ann_recall_at_10_vs_exact": 37.61
+          },
+          "global_m1_rigid": {
+            "R@1": 71.79,
+            "R@5": 77.69,
+            "R@10": 80.33,
+            "mAP@100": 38.48,
+            "ann_recall_at_10_vs_exact": 58.61
+          },
+          "drift_adapter_mlp": {
+            "R@1": 52.12,
+            "R@5": 64.57,
+            "R@10": 67.88,
+            "mAP@100": 12.87,
+            "ann_recall_at_10_vs_exact": 53.86
+          },
+          "atlas_bc_adjoint": {
+            "R@1": 71.68,
+            "R@5": 77.8,
+            "R@10": 80.55,
+            "mAP@100": 35.71,
+            "ann_recall_at_10_vs_exact": 50.34
+          }
+        }
+      },
+      "ivf1024_pq64_np128": {
+        "factory": "IVF1024,PQ64",
+        "nprobe": 128,
+        "ef_search": null,
+        "build_sec": 26.0,
+        "est_index_mem_mb": 61.0,
+        "b1_search_ms": 1.946,
+        "b64_search_ms": 50.288,
+        "b64_qps": 1272.7,
+        "methods": {
+          "source_only_eta0": {
+            "R@1": 55.32,
+            "R@5": 69.53,
+            "R@10": 73.39,
+            "mAP@100": 16.69,
+            "ann_recall_at_10_vs_exact": 62.1
+          },
+          "nocomp_zt_vs_G0": {
+            "R@1": 70.85,
+            "R@5": 75.92,
+            "R@10": 78.13,
+            "mAP@100": 45.16,
+            "ann_recall_at_10_vs_exact": 58.37
+          },
+          "global_m1_rigid": {
+            "R@1": 72.89,
+            "R@5": 78.4,
+            "R@10": 80.83,
+            "mAP@100": 51.07,
+            "ann_recall_at_10_vs_exact": 69.11
+          },
+          "drift_adapter_mlp": {
+            "R@1": 54.1,
+            "R@5": 67.77,
+            "R@10": 72.18,
+            "mAP@100": 16.93,
+            "ann_recall_at_10_vs_exact": 62.62
+          },
+          "atlas_bc_adjoint": {
+            "R@1": 72.95,
+            "R@5": 78.84,
+            "R@10": 81.82,
+            "mAP@100": 52.36,
+            "ann_recall_at_10_vs_exact": 64.29
+          }
+        }
+      },
+      "hnsw32": {
+        "factory": "HNSW32",
+        "nprobe": null,
+        "ef_search": 64,
+        "build_sec": 76.05,
+        "est_index_mem_mb": 2197.3,
+        "b1_search_ms": 0.423,
+        "b64_search_ms": 4.344,
+        "b64_qps": 14733.0,
+        "methods": {
+          "source_only_eta0": {
+            "R@1": 58.29,
+            "R@5": 72.23,
+            "R@10": 76.31,
+            "mAP@100": 26.45,
+            "ann_recall_at_10_vs_exact": 90.04
+          },
+          "nocomp_zt_vs_G0": {
+            "R@1": 72.12,
+            "R@5": 76.75,
+            "R@10": 78.62,
+            "mAP@100": 60.74,
+            "ann_recall_at_10_vs_exact": 90.64
+          },
+          "global_m1_rigid": {
+            "R@1": 74.1,
+            "R@5": 78.84,
+            "R@10": 81.27,
+            "mAP@100": 61.14,
+            "ann_recall_at_10_vs_exact": 94.52
+          },
+          "drift_adapter_mlp": {
+            "R@1": 58.02,
+            "R@5": 70.52,
+            "R@10": 74.71,
+            "mAP@100": 27.11,
+            "ann_recall_at_10_vs_exact": 95.67
+          },
+          "atlas_bc_adjoint": {
+            "R@1": 74.16,
+            "R@5": 78.95,
+            "R@10": 81.21,
+            "mAP@100": 62.95,
+            "ann_recall_at_10_vs_exact": 93.75
+          }
+        }
+      }
+    }
+  },
+  "elapsed_sec": 455.6,
+  "peak_vram_mb": 3495.7,
+  "run_meta": {
+    "timestamp_utc": "2026-12-11T09:28:47+00:00",
+    "git_commit": "54844fe",
+    "seed": 42,
+    "cmd": "run_1m_scalability.py --no-tqdm",
+    "python_version": "3.11.14",
+    "torch_version": "2.9.1+cu130",
+    "cuda_version": "13.0",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_power_limit_w": 270.0,
+    "gpu_max_sm_clock_mhz": 2130,
+    "gpu_app_sm_clock_mhz": null,
+    "gpu_current_sm_clock_mhz": 1650
+  }
+}

@@ -1,0 +1,26 @@
+# ATLAS-BC Unified Reference Configuration
+# Loaded dynamically via core.paths.load_default_config() / get_default_transport_config()
+# (used by scripts/check_env.py, core/paths.py, GlobalOneHopPolar, and HierarchicalNonRigidAtlas).
+project:
+  data_root: ./data/retrieval
+  model_root: ./models
+
+models:
+  clip_b16: openai/clip-vit-base-patch16
+  clip_l14: openai/clip-vit-large-patch14
+  siglip2_b16: google/siglip2-base-patch16-256
+  dinov2_b14: facebook/dinov2-base
+
+transport:
+  beta: 0.95
+  ns_steps: 20
+  num_charts: 8
+  tau: 12.0
+  global_ridge: 0.05
+  local_ridge: 0.35
+  rel_ridge: 0.002
+  gamma: 0.65
+  kappa_max: 3.0
+  gamma_pullback: 1.0
+  kappa_pullback: 6.0
+  center_cone: true

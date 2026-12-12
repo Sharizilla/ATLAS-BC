@@ -1,0 +1,81 @@
+{
+  "proposition_1": {
+    "rank1_eta0_max_err": 5.960464477539063e-08,
+    "rank1_asym_orth_err": 7.286998311428761e-07,
+    "adv_spd_orth_err": 3.5762786865234375e-07,
+    "adv_spd_id_err": 5.960464477539063e-08,
+    "adv_5probe_spd_err": 1.4359525266627315e-06,
+    "overflow_1e38_err": 5.960464477539063e-08,
+    "tiny_1e38_err": 4.41574229625985e-07,
+    "tiny_1e20_err": 3.85012185688538e-07,
+    "full_polar_nan_safe": true,
+    "ns_guard_tight_err": 1.1109043498436222e-06,
+    "batch64_eta0_max_err": 5.960464477539063e-08,
+    "rigid_reduction_p_err": 0.0,
+    "rigid_reduction_orth_err": 7.152557373046875e-07,
+    "rigid_reduction_adj_err": 1.9371509552001953e-07,
+    "rigid_reduction_fwd_inv_err": 2.086162567138672e-07,
+    "pass": true
+  },
+  "theorem_1": {
+    "part_a_inv_pullback_err": 8.940696716308594e-07,
+    "part_b_adjoint_duality_err": 3.8743019104003906e-07,
+    "part_c_random_rel_warp": 0.22079415619373322,
+    "part_c_worst_case_witness": 0.5555555326813753,
+    "part_c_theoretical_bound": 0.5555555555555556,
+    "pass": true
+  },
+  "theorem_2": {
+    "empirical_best_global_mse": 0.16258515417575836,
+    "exact_trace_mse_at_qbar": 0.16489074379205704,
+    "theorem2_lower_bound": 0.08433524145720117,
+    "noisy_sigma_loc": 0.21912564653147812,
+    "noisy_emp_mse": 0.20106279850006104,
+    "noisy_minkowski_floor": 0.03389017661331189,
+    "narrow_cone_emp_mse": 0.10231850296258926,
+    "narrow_cone_efold": 0.1023184967537721,
+    "pass": true
+  },
+  "theorem_3": {
+    "part_a_max_emp_lip": 0.4316161870956421,
+    "part_a_lip_bound": 2.636962056159973,
+    "part_a_centered_mu_norm": 0.6499999761581421,
+    "part_a_centered_emp_lip": 0.35870444774627686,
+    "part_a_centered_lip_bound": 6.936199163422504,
+    "part_a_nearpole_mu_norm": 0.9900000095367432,
+    "part_a_nearpole_emp_lip": 65.18365478515625,
+    "part_a_nearpole_lip_bound": 231.8196157194402,
+    "part_a_composed_adj_emp_lip": 1.001876950263977,
+    "part_a_composed_adj_bound": 1.0312946851615001,
+    "part_b_shrinkage": {
+      "dense_chart": {
+        "emp_polar_dev": 0.2702363133430481,
+        "li_bound": 0.5479845989288199,
+        "sym_min": 0.014868921600282192
+      },
+      "sparse_tail_chart": {
+        "emp_polar_dev": 0.08216309547424316,
+        "li_bound": 0.09953371401258836,
+        "sym_min": 0.0016372223617509007
+      }
+    },
+    "part_c_delta_q": 0.32198798656463623,
+    "part_c_max_cos_dist": 0.08989724516868591,
+    "part_c_bound_2delta": 0.6439759731292725,
+    "pass": true
+  },
+  "run_meta": {
+    "timestamp_utc": "2026-12-11T09:46:11+00:00",
+    "git_commit": "54844fe",
+    "seed": 0,
+    "cmd": "verify_theorems.py --out outputs/theorem_verification.json --no-tqdm",
+    "python_version": "3.11.14",
+    "torch_version": "2.9.1+cu130",
+    "cuda_version": "13.0",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_power_limit_w": 270.0,
+    "gpu_max_sm_clock_mhz": 2130,
+    "gpu_app_sm_clock_mhz": null,
+    "gpu_current_sm_clock_mhz": 1650
+  }
+}

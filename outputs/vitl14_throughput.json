@@ -1,0 +1,19 @@
+{
+  "imgs_per_sec": 297.9,
+  "full_1m_reindex_sec": 3357.0,
+  "full_1m_reindex_min": 55.95,
+  "run_meta": {
+    "timestamp_utc": "2026-12-11T00:08:37+00:00",
+    "git_commit": "a0dc150",
+    "seed": 42,
+    "cmd": "run_extended_benchmarks.py --blocks vitl14 --no-tqdm",
+    "python_version": "3.11.14",
+    "torch_version": "2.9.1+cu130",
+    "cuda_version": "13.0",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_power_limit_w": 270.0,
+    "gpu_max_sm_clock_mhz": 2130,
+    "gpu_app_sm_clock_mhz": null,
+    "gpu_current_sm_clock_mhz": 1650
+  }
+}

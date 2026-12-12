@@ -1,0 +1,59 @@
+cff-version: 1.2.0
+message: "If you use this codebase, benchmark logs, or pretrained checkpoints in your research, please cite this work."
+title: "ATLAS-BC: Adjoint Transport via Locally Regularized Atlas for Streaming Backward-Compatible Image Retrieval"
+version: "1.0.0"
+date-released: "2026-12-12"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Hao
+    orcid: "https://orcid.org/0009-0003-4621-4944"
+    affiliation: "Independent Researcher, Suzhou, China"
+    email: "saniceech@gmail.com"
+repository-code: "https://github.com/Sharizilla/ATLAS-BC"
+url: "https://huggingface.co/Sanicee/ATLAS-BC"
+doi: "10.5281/zenodo.25118030"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25118030"
+    description: "Zenodo software archive DOI for ATLAS-BC v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25118029"
+    description: "Zenodo concept DOI for all software versions of ATLAS-BC"
+  - type: doi
+    value: "10.5281/zenodo.25123134"
+    description: "Zenodo preprint DOI (v1) for ATLAS-BC"
+  - type: doi
+    value: "10.5281/zenodo.25123133"
+    description: "Zenodo concept DOI for all preprint versions of ATLAS-BC"
+license: MIT
+abstract: >-
+  Official PyTorch implementation, formal theorem verification scripts,
+  36 experimental JSON benchmark logs, and figure/table generation scripts for
+  ATLAS-BC, a single-hop backpropagation-free transport operator for streaming
+  backward-compatible visual and cross-modal retrieval combining a spectrally
+  conditioned global polar adjoint anchor with a Bayesian-regularized
+  von Mises-Fisher local polar atlas in legacy space. Pretrained SafeTensors
+  checkpoints are hosted at https://huggingface.co/Sanicee/ATLAS-BC.
+keywords:
+  - adjoint duality
+  - backward-compatible retrieval
+  - hyperspherical manifold transport
+  - polar decomposition
+  - streaming test-time adaptation
+  - vector databases
+preferred-citation:
+  type: generic
+  title: "Adjoint Transport via Locally Regularized Atlas for Streaming Backward-Compatible Image Retrieval"
+  authors:
+    - family-names: Chen
+      given-names: Hao
+      orcid: "https://orcid.org/0009-0003-4621-4944"
+      affiliation: "Independent Researcher, Suzhou, China"
+      email: "saniceech@gmail.com"
+  year: 2026
+  month: 12
+  doi: "10.5281/zenodo.25123134"
+  url: "https://doi.org/10.5281/zenodo.25123134"
+  publisher:
+    name: "Zenodo"

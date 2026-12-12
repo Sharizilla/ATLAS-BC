@@ -1,0 +1,1606 @@
+{
+  "repo_id": "Sanicee/ATLAS-BC",
+  "code_repo": "https://github.com/Sharizilla/ATLAS-BC",
+  "atlas_preset": {
+    "beta": 0.95,
+    "ns_steps": 20,
+    "num_charts": 8,
+    "tau": 12.0,
+    "global_ridge": 0.05,
+    "local_ridge": 0.35,
+    "rel_ridge": 0.002,
+    "gamma": 0.65,
+    "kappa_max": 3.0,
+    "gamma_pullback": 1.0,
+    "kappa_pullback": 6.0,
+    "center_cone": true
+  },
+  "num_checkpoints": 14,
+  "total_bytes": 1323987547,
+  "checkpoints": [
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "domainnet_clip_b16_lora",
+      "benchmark": "domainnet",
+      "backbone_key": "clip_b16",
+      "base_model_id": "openai/clip-vit-base-patch16",
+      "model_type": "clip",
+      "param_mode": "lora",
+      "objective": "zeroshot_sar",
+      "lr": 0.0003,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 512,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 230,
+        "_cond_02t": 2.999999761581421,
+        "_cond_t20": 6.000000476837158,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 889056,
+      "atlas_bytes": 57691312,
+      "files": {
+        "adapter.safetensors": {
+          "size": 889056,
+          "sha256": "1e012559c1e7099ba81bc16f4ad7ac1881fa4d07498baca4bc320efcab30c87c"
+        },
+        "atlas_transport.safetensors": {
+          "size": 57691312,
+          "sha256": "86f81bf8e26ecca523cd3e4b2a5db35495630c1cb59ee80123c7713f9ee2eec4"
+        },
+        "config.json": {
+          "size": 814,
+          "sha256": "c1d58026c4e5d8eb20c61e13eaff897af87762724f3c2e2d04a78f2efd9da926"
+        },
+        "eval_metrics.json": {
+          "size": 1254,
+          "sha256": "6b6d6edc46594916503e86356b8fb2a7834dab66210d6c1c0fbfec2767ab8d43"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "domainnet_clip_b16_lora",
+        "stream_pair_cos_end": 0.3636,
+        "source_only_eta0": {
+          "R@1": 60.16528925619835,
+          "R@5": 76.47382920110194,
+          "R@10": 82.03856749311295,
+          "mAP": 33.25074251033058
+        },
+        "oracle_reindexed": {
+          "R@1": 74.49035812672176,
+          "R@5": 81.76308539944904,
+          "R@10": 83.19559228650138,
+          "mAP": 69.1772595450241
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 73.05785123966942,
+          "R@5": 79.44903581267218,
+          "R@10": 81.37741046831955,
+          "mAP": 68.57481060606061
+        },
+        "global_m1": {
+          "R@1": 73.60881542699724,
+          "R@5": 80.60606060606061,
+          "R@10": 82.86501377410468,
+          "mAP": 67.79958005122245
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 74.3801652892562,
+          "R@5": 80.38567493112947,
+          "R@10": 82.69972451790633,
+          "mAP": 69.42234848484848
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 73.38842975206612,
+          "R@5": 81.92837465564739,
+          "R@10": 84.95867768595042,
+          "mAP": 59.028311905453684
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 74.0495867768595,
+          "R@5": 80.49586776859505,
+          "R@10": 82.53443526170798,
+          "mAP": 69.12642381736399
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 102.5
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "domainnet_siglip2_b16_lora",
+      "benchmark": "domainnet",
+      "backbone_key": "siglip2_b16",
+      "base_model_id": "google/siglip2-base-patch16-256",
+      "model_type": "siglip",
+      "param_mode": "lora",
+      "objective": "zeroshot_sar",
+      "lr": 5e-05,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 768,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "rel_ridge": 0.002,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "ns_steps": 20,
+        "step": 230,
+        "_cond_02t": 3.0,
+        "_cond_t20": 6.000000476837158
+      },
+      "adapter_bytes": 889056,
+      "atlas_bytes": 129790136,
+      "files": {
+        "adapter.safetensors": {
+          "size": 889056,
+          "sha256": "64a318f444f814f32f8689ab53f898a8af1a2ac80cf19e1c10d3e80278363fec"
+        },
+        "atlas_transport.safetensors": {
+          "size": 129790136,
+          "sha256": "11282e24683c2d8fd38586f25ecc29ad8864c01b192d1b49f7447189fc6e868a"
+        },
+        "config.json": {
+          "size": 810,
+          "sha256": "0250782d9c7dc47cf707fdb370b9047115031328edb913abc2d99b031873b56e"
+        },
+        "eval_metrics.json": {
+          "size": 1252,
+          "sha256": "b41ce2a9ecd38cd53a744f2b0a3f027eabd8e3f5308d051c2a25dd18ab0ac9c5"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "domainnet_siglip2_b16_lora",
+        "stream_pair_cos_end": 0.5409,
+        "source_only_eta0": {
+          "R@1": 65.89531680440771,
+          "R@5": 81.59779614325069,
+          "R@10": 86.50137741046832,
+          "mAP": 37.49820761772555
+        },
+        "oracle_reindexed": {
+          "R@1": 84.35261707988981,
+          "R@5": 90.3030303030303,
+          "R@10": 92.12121212121212,
+          "mAP": 77.7922356555613
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 83.63636363636364,
+          "R@5": 90.633608815427,
+          "R@10": 92.8374655647383,
+          "mAP": 75.74339811466942
+        },
+        "global_m1": {
+          "R@1": 83.47107438016529,
+          "R@5": 90.85399449035813,
+          "R@10": 92.72727272727273,
+          "mAP": 72.9701892863292
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 84.79338842975207,
+          "R@5": 91.01928374655647,
+          "R@10": 93.05785123966942,
+          "mAP": 78.21064426222452
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 79.61432506887053,
+          "R@5": 88.7603305785124,
+          "R@10": 91.29476584022039,
+          "mAP": 52.88169335399449
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 84.51790633608816,
+          "R@5": 91.07438016528926,
+          "R@10": 92.39669421487604,
+          "mAP": 77.87492063748279
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 142.6
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "domainnet_dinov2_b14_lora",
+      "benchmark": "domainnet",
+      "backbone_key": "dinov2_b14",
+      "base_model_id": "facebook/dinov2-base",
+      "model_type": "dinov2",
+      "param_mode": "lora",
+      "objective": "pure_visual_proto",
+      "lr": 8e-05,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 768,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 230,
+        "_cond_02t": 3.0,
+        "_cond_t20": 6.000000476837158,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 888528,
+      "atlas_bytes": 129790136,
+      "files": {
+        "adapter.safetensors": {
+          "size": 888528,
+          "sha256": "3db5941e473205e1c690855e9b49f898a0d362accc02c0017b7ac6e462d43985"
+        },
+        "atlas_transport.safetensors": {
+          "size": 129790136,
+          "sha256": "0ced7f29d65f3419f221837d22c8920258075fa51d5d03070c4543a64726ed91"
+        },
+        "config.json": {
+          "size": 802,
+          "sha256": "af05ce54b7d8cd5a42ec4fc074fa18d8a58ce26294be9a6212452cd88555dfcb"
+        },
+        "eval_metrics.json": {
+          "size": 1257,
+          "sha256": "fc8db65dc0830f2c17f8703cbff1ad24d36f3adac69af12bdb89014f1822a8aa"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "domainnet_dinov2_b14_lora",
+        "stream_pair_cos_end": 0.7213,
+        "source_only_eta0": {
+          "R@1": 61.04683195592286,
+          "R@5": 73.33333333333333,
+          "R@10": 77.13498622589532,
+          "mAP": 46.84360472623967
+        },
+        "oracle_reindexed": {
+          "R@1": 68.7603305785124,
+          "R@5": 79.55922865013774,
+          "R@10": 82.64462809917356,
+          "mAP": 57.752685546875
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 69.20110192837465,
+          "R@5": 77.24517906336088,
+          "R@10": 80.49586776859505,
+          "mAP": 56.72203211088154
+        },
+        "global_m1": {
+          "R@1": 69.0358126721763,
+          "R@5": 78.95316804407713,
+          "R@10": 82.14876033057851,
+          "mAP": 56.013906599733126
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 69.75206611570248,
+          "R@5": 79.39393939393939,
+          "R@10": 81.98347107438016,
+          "mAP": 57.434085394068525
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 66.72176308539945,
+          "R@5": 77.68595041322314,
+          "R@10": 81.21212121212122,
+          "mAP": 52.005855675899625
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 69.91735537190083,
+          "R@5": 79.44903581267218,
+          "R@10": 82.25895316804407,
+          "mAP": 57.58557700585399
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 129.5
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "domainnet_clip_l14_lora",
+      "benchmark": "domainnet",
+      "backbone_key": "clip_l14",
+      "base_model_id": "openai/clip-vit-large-patch14",
+      "model_type": "clip",
+      "param_mode": "lora",
+      "objective": "zeroshot_sar",
+      "lr": 0.0001,
+      "batch_size": 32,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 768,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 460,
+        "_cond_02t": 3.0,
+        "_cond_t20": 6.000000476837158,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 1184040,
+      "atlas_bytes": 129790136,
+      "files": {
+        "adapter.safetensors": {
+          "size": 1184040,
+          "sha256": "5580ec89f8f76c17de006411e0e2daed6cf3fe90614b29ab967adce15fffda89"
+        },
+        "atlas_transport.safetensors": {
+          "size": 129790136,
+          "sha256": "95137a58607e9591246484c2e92bfa2f40dac21e46c4ef86e15d2bb328371a5b"
+        },
+        "config.json": {
+          "size": 801,
+          "sha256": "3668305660da099f967d93e1a0fcad1387557b5e81372fae02edecd25b3da51b"
+        },
+        "eval_metrics.json": {
+          "size": 1254,
+          "sha256": "6d2e3958b04543d473331cb25ce77a8f13cd26bb5bc4be270d45491049866851"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "domainnet_clip_l14_lora",
+        "stream_pair_cos_end": 0.3981,
+        "source_only_eta0": {
+          "R@1": 69.80716253443526,
+          "R@5": 83.96694214876032,
+          "R@10": 87.21763085399449,
+          "mAP": 36.76247000365875
+        },
+        "oracle_reindexed": {
+          "R@1": 82.42424242424242,
+          "R@5": 87.76859504132231,
+          "R@10": 89.31129476584022,
+          "mAP": 78.94561851648588
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 82.25895316804407,
+          "R@5": 88.59504132231405,
+          "R@10": 90.41322314049587,
+          "mAP": 76.7863123870093
+        },
+        "global_m1": {
+          "R@1": 83.08539944903582,
+          "R@5": 87.98898071625344,
+          "R@10": 90.52341597796143,
+          "mAP": 75.69297601368801
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 82.92011019283747,
+          "R@5": 87.93388429752066,
+          "R@10": 89.75206611570248,
+          "mAP": 77.1049293539084
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 80.88154269972452,
+          "R@5": 87.32782369146005,
+          "R@10": 90.24793388429752,
+          "mAP": 64.33257636288309
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 83.63636363636364,
+          "R@5": 87.93388429752066,
+          "R@10": 89.86225895316804,
+          "mAP": 76.96224496384298
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 418.1
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "domainnet_clip_b16_tent_ln",
+      "benchmark": "domainnet",
+      "backbone_key": "clip_b16",
+      "base_model_id": "openai/clip-vit-base-patch16",
+      "model_type": "clip",
+      "param_mode": "ln",
+      "objective": "tent",
+      "lr": 0.0005,
+      "batch_size": 64,
+      "lora_rank": 0,
+      "lora_alpha": 0.0,
+      "lora_last_n_layers": 0,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 512,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 230,
+        "_cond_02t": 3.0,
+        "_cond_t20": 6.000000476837158,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 165400,
+      "atlas_bytes": 57691312,
+      "files": {
+        "adapter.safetensors": {
+          "size": 165400,
+          "sha256": "e885a0549699a151e0a7cd5096e91ef4087acc2a6e02c85c99d8b8ab872d1453"
+        },
+        "atlas_transport.safetensors": {
+          "size": 57691312,
+          "sha256": "92855ef6881f8cc1ef4f7f3bc8f4e73b77db348e837d5326ef4a674383197b73"
+        },
+        "config.json": {
+          "size": 792,
+          "sha256": "c9355fd56ef73a6a307320cf5fb58a45590c98aee24423e01faa1e6d41458b31"
+        },
+        "eval_metrics.json": {
+          "size": 1259,
+          "sha256": "78b432024951016d8bdd3d6cf15ef7ea848ed0ea0493205fd83f418f666aeb28"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "domainnet_clip_b16_tent_ln",
+        "stream_pair_cos_end": 0.7444,
+        "source_only_eta0": {
+          "R@1": 60.16528925619835,
+          "R@5": 76.47382920110194,
+          "R@10": 82.03856749311295,
+          "mAP": 33.25074251033058
+        },
+        "oracle_reindexed": {
+          "R@1": 71.07438016528926,
+          "R@5": 84.79338842975207,
+          "R@10": 88.37465564738292,
+          "mAP": 56.37427968427169
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 70.74380165289256,
+          "R@5": 84.18732782369146,
+          "R@10": 87.71349862258953,
+          "mAP": 54.04457281443698
+        },
+        "global_m1": {
+          "R@1": 70.24793388429752,
+          "R@5": 83.91184573002755,
+          "R@10": 87.10743801652893,
+          "mAP": 53.78618056452307
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 71.29476584022039,
+          "R@5": 84.46280991735537,
+          "R@10": 88.09917355371901,
+          "mAP": 57.87763779485193
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 63.25068870523416,
+          "R@5": 78.67768595041322,
+          "R@10": 82.64462809917356,
+          "mAP": 38.13690942181044
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 71.12947658402204,
+          "R@5": 84.29752066115702,
+          "R@10": 87.43801652892562,
+          "mAP": 56.15731063296315
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 100.2
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "domainnet_clip_b16_sar_ln",
+      "benchmark": "domainnet",
+      "backbone_key": "clip_b16",
+      "base_model_id": "openai/clip-vit-base-patch16",
+      "model_type": "clip",
+      "param_mode": "ln",
+      "objective": "sar_sam",
+      "lr": 0.001,
+      "batch_size": 64,
+      "lora_rank": 0,
+      "lora_alpha": 0.0,
+      "lora_last_n_layers": 0,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 512,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 230,
+        "_cond_02t": 3.0,
+        "_cond_t20": 6.000000476837158,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 165400,
+      "atlas_bytes": 57691312,
+      "files": {
+        "adapter.safetensors": {
+          "size": 165400,
+          "sha256": "89247da0fcc44066450158fd7952e05e5eac2e37b1b68c9175a84d0f0844024b"
+        },
+        "atlas_transport.safetensors": {
+          "size": 57691312,
+          "sha256": "c3483715dec1b2da04f07a3b1114ebbb33d2e0e7a624e2fd60c2b73d19614d5f"
+        },
+        "config.json": {
+          "size": 793,
+          "sha256": "b118ca359b41f8efb302b4d8cb6726cae2fc45a9e43e2645416476ce41dbe9cb"
+        },
+        "eval_metrics.json": {
+          "size": 1255,
+          "sha256": "d294aab845d472194a6fb58396f75abd1a2b412e61052119f38dcc58b6a028ef"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "domainnet_clip_b16_sar_ln",
+        "stream_pair_cos_end": 0.5219,
+        "source_only_eta0": {
+          "R@1": 60.16528925619835,
+          "R@5": 76.47382920110194,
+          "R@10": 82.03856749311295,
+          "mAP": 33.25074251033058
+        },
+        "oracle_reindexed": {
+          "R@1": 72.12121212121212,
+          "R@5": 82.64462809917356,
+          "R@10": 86.00550964187327,
+          "mAP": 59.50086861602531
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 70.46831955922865,
+          "R@5": 82.53443526170798,
+          "R@10": 85.9504132231405,
+          "mAP": 58.4946998617209
+        },
+        "global_m1": {
+          "R@1": 69.91735537190083,
+          "R@5": 81.70798898071625,
+          "R@10": 85.56473829201101,
+          "mAP": 57.21518608492597
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 71.12947658402204,
+          "R@5": 82.53443526170798,
+          "R@10": 85.89531680440771,
+          "mAP": 61.080070054235534
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 65.34435261707989,
+          "R@5": 79.55922865013774,
+          "R@10": 83.4159779614325,
+          "mAP": 44.23984159779614
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 70.52341597796143,
+          "R@5": 82.2038567493113,
+          "R@10": 85.45454545454545,
+          "mAP": 60.32341570893595
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 141.6
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "cub200c_clip_b16_lora",
+      "benchmark": "cub200c",
+      "backbone_key": "clip_b16",
+      "base_model_id": "openai/clip-vit-base-patch16",
+      "model_type": "clip",
+      "param_mode": "lora",
+      "objective": "zeroshot_sar",
+      "lr": 5e-05,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 512,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "rel_ridge": 0.002,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "ns_steps": 20,
+        "step": 91,
+        "_cond_02t": 3.0,
+        "_cond_t20": 5.470941066741943
+      },
+      "adapter_bytes": 889056,
+      "atlas_bytes": 57691312,
+      "files": {
+        "adapter.safetensors": {
+          "size": 889056,
+          "sha256": "8ecdd29d28dd7cb1b3340bdf47c2156e611d2c748315eafab717bc0fb1c85be0"
+        },
+        "atlas_transport.safetensors": {
+          "size": 57691312,
+          "sha256": "eb3c862454558a3a26affe31bb9bb148c06e95008a50b497de847dfd0f867e59"
+        },
+        "config.json": {
+          "size": 794,
+          "sha256": "aba1d4613628e9ecad712c3c10db0b805b3b6b8eb3899f4a38faf853ce05b610"
+        },
+        "eval_metrics.json": {
+          "size": 1253,
+          "sha256": "63009dd50e89a0b2c3dbf4541b8bda9819a857605a086eee6a64ddaa41008e2c"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "cub200c_clip_b16_lora",
+        "stream_pair_cos_end": 0.673,
+        "source_only_eta0": {
+          "R@1": 53.65895754228512,
+          "R@5": 82.60269244045564,
+          "R@10": 90.59371763893684,
+          "mAP": 26.898930226682506
+        },
+        "oracle_reindexed": {
+          "R@1": 67.75975146703486,
+          "R@5": 88.40179496030376,
+          "R@10": 93.44149119779082,
+          "mAP": 42.6356791297773
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 58.025543665861235,
+          "R@5": 83.44839489126683,
+          "R@10": 90.714532274767,
+          "mAP": 34.493746508966034
+        },
+        "global_m1": {
+          "R@1": 63.117017604418365,
+          "R@5": 86.67587159130134,
+          "R@10": 92.6475664480497,
+          "mAP": 37.17124393819981
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 64.73938557128064,
+          "R@5": 87.45253710735243,
+          "R@10": 92.87193648602002,
+          "mAP": 39.89647630580261
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 57.00724887814981,
+          "R@5": 84.91542975491888,
+          "R@10": 91.85364169830859,
+          "mAP": 29.222675780407265
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 66.34449430445288,
+          "R@5": 88.36727649292371,
+          "R@10": 93.68312046945115,
+          "mAP": 40.86272266349753
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 83.2
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "cub200c_siglip2_b16_lora",
+      "benchmark": "cub200c",
+      "backbone_key": "siglip2_b16",
+      "base_model_id": "google/siglip2-base-patch16-256",
+      "model_type": "siglip",
+      "param_mode": "lora",
+      "objective": "zeroshot_sar",
+      "lr": 5e-05,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 768,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "rel_ridge": 0.002,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "ns_steps": 20,
+        "step": 91,
+        "_cond_02t": 3.0,
+        "_cond_t20": 5.68458366394043
+      },
+      "adapter_bytes": 889056,
+      "atlas_bytes": 129790136,
+      "files": {
+        "adapter.safetensors": {
+          "size": 889056,
+          "sha256": "2a4112ab434fa23b4bf788b49501700476f6a5dbe8c2a915e64150b9164a3984"
+        },
+        "atlas_transport.safetensors": {
+          "size": 129790136,
+          "sha256": "5afc4422fd58be842e893a7d9dc0577337b323065efbffb2b09d8cca7fa149d1"
+        },
+        "config.json": {
+          "size": 804,
+          "sha256": "937d5f15a3c883502235dd03639ff577f0f26413f4a2c122b9f446519b81c769"
+        },
+        "eval_metrics.json": {
+          "size": 1255,
+          "sha256": "b1f4cf5f6455763347c1006086d6a4296fb38b98475e8b49d79371e08706c981"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "cub200c_siglip2_b16_lora",
+        "stream_pair_cos_end": 0.7195,
+        "source_only_eta0": {
+          "R@1": 59.59613393165343,
+          "R@5": 85.36416983085951,
+          "R@10": 91.95719710044874,
+          "mAP": 34.22050805267977
+        },
+        "oracle_reindexed": {
+          "R@1": 68.45012081463582,
+          "R@5": 88.81601656886434,
+          "R@10": 94.01104590956162,
+          "mAP": 46.82466021726409
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 56.541249568519156,
+          "R@5": 82.9996548153262,
+          "R@10": 90.40386606834656,
+          "mAP": 34.88034691776043
+        },
+        "global_m1": {
+          "R@1": 65.96479116327235,
+          "R@5": 87.79772178115292,
+          "R@10": 93.07904729030031,
+          "mAP": 41.9284497946758
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 67.31101139109424,
+          "R@5": 88.33275802554367,
+          "R@10": 93.35519502934069,
+          "mAP": 44.70558574704166
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 63.410424577148774,
+          "R@5": 87.24542630307215,
+          "R@10": 93.07904729030031,
+          "mAP": 37.291260345006016
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 68.0704176734553,
+          "R@5": 89.17846047635484,
+          "R@10": 93.9247497411115,
+          "mAP": 46.37786106771957
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 98.9
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "cub200c_clip_l14_lora",
+      "benchmark": "cub200c",
+      "backbone_key": "clip_l14",
+      "base_model_id": "openai/clip-vit-large-patch14",
+      "model_type": "clip",
+      "param_mode": "lora",
+      "objective": "zeroshot_sar",
+      "lr": 3e-05,
+      "batch_size": 32,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 768,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "rel_ridge": 0.002,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "ns_steps": 20,
+        "step": 182,
+        "_cond_02t": 3.0,
+        "_cond_t20": 5.305426120758057
+      },
+      "adapter_bytes": 1184040,
+      "atlas_bytes": 129790136,
+      "files": {
+        "adapter.safetensors": {
+          "size": 1184040,
+          "sha256": "31d83b241577970cd60e9676ee70221b2a9d9fc587bc2952c4f09ee1e248e7d0"
+        },
+        "atlas_transport.safetensors": {
+          "size": 129790136,
+          "sha256": "4557c180236cacf371e7d56dee6367ca227d7d5524f69849603b248c2bf33945"
+        },
+        "config.json": {
+          "size": 796,
+          "sha256": "603bdb78564ba6b2f2068e7b0710780f3e01fd8f2fca0d747d7308468a0b6137"
+        },
+        "eval_metrics.json": {
+          "size": 1252,
+          "sha256": "e6e57aceebe65ac5a57d875c9c00db0359cc3d89a2d5ce237b4b449da3544e34"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "cub200c_clip_l14_lora",
+        "stream_pair_cos_end": 0.6919,
+        "source_only_eta0": {
+          "R@1": 63.824646185709355,
+          "R@5": 87.29720400414222,
+          "R@10": 93.01001035554022,
+          "mAP": 36.92655290123673
+        },
+        "oracle_reindexed": {
+          "R@1": 77.26958923023818,
+          "R@5": 92.97549188816016,
+          "R@10": 95.73696927856403,
+          "mAP": 56.454994483450015
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 70.03797031411806,
+          "R@5": 90.45564376941664,
+          "R@10": 95.09837763203313,
+          "mAP": 47.104886798641374
+        },
+        "global_m1": {
+          "R@1": 73.7141870900932,
+          "R@5": 91.6465308940283,
+          "R@10": 95.52985847428374,
+          "mAP": 50.93887481847466
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 74.50811183983431,
+          "R@5": 92.11253020365896,
+          "R@10": 95.7887469796341,
+          "mAP": 54.03276995868571
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 66.94856748360372,
+          "R@5": 89.7134967207456,
+          "R@10": 94.49430445288229,
+          "mAP": 40.1161981279125
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 75.75077666551606,
+          "R@5": 92.75112185018985,
+          "R@10": 95.82326544701415,
+          "mAP": 54.28424344047991
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 241.3
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "flickr30kc_clip_b16_lora",
+      "benchmark": "flickr30kc",
+      "backbone_key": "clip_b16",
+      "base_model_id": "openai/clip-vit-base-patch16",
+      "model_type": "clip",
+      "param_mode": "lora",
+      "objective": "crossmodal_tcr",
+      "lr": 0.0003,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 512,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 63,
+        "_cond_02t": 3.0,
+        "_cond_t20": 6.000000476837158,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 889056,
+      "atlas_bytes": 57691312,
+      "files": {
+        "adapter.safetensors": {
+          "size": 889056,
+          "sha256": "f2ac052536a299ddd5ede24872d854ac4908477a3216590ec0ee512b79d4444d"
+        },
+        "atlas_transport.safetensors": {
+          "size": 57691312,
+          "sha256": "cb88732b0dbcd9ce18518a29cfd5954b3ebfe288a1b91c6f0776380f8fd00acb"
+        },
+        "config.json": {
+          "size": 803,
+          "sha256": "954024509018bebd6ac8e44168181eee4ab247f6046bed95c6d473c1e2df0fc9"
+        },
+        "eval_metrics.json": {
+          "size": 1940,
+          "sha256": "9a8819f4025c970294b011fd15d9c9d0cf2b1a5da0eabc78333f4d8822a7877c"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "flickr30kc_clip_b16_lora",
+        "stream_pair_cos_end": 0.5675,
+        "source_only_eta0": {
+          "R@1": 99.3,
+          "R@5": 100.0,
+          "R@10": 100.0,
+          "mAP": 99.63333740234376
+        },
+        "oracle_reindexed": {
+          "R@1": 100.0,
+          "R@5": 100.0,
+          "R@10": 100.0,
+          "mAP": 100.0
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 99.6,
+          "R@5": 100.0,
+          "R@10": 100.0,
+          "mAP": 99.8
+        },
+        "global_m1": {
+          "R@1": 100.0,
+          "R@5": 100.0,
+          "R@10": 100.0,
+          "mAP": 100.0
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 100.0,
+          "R@5": 100.0,
+          "R@10": 100.0,
+          "mAP": 100.0
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 99.7,
+          "R@5": 100.0,
+          "R@10": 100.0,
+          "mAP": 99.85
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 100.0,
+          "R@5": 100.0,
+          "R@10": 100.0,
+          "mAP": 100.0
+        },
+        "cross_modal": {
+          "source_only_i2t": {
+            "R@1": 78.6,
+            "R@5": 94.6,
+            "R@10": 98.3,
+            "mAP": 64.37188110351562
+          },
+          "global_m1_i2t": {
+            "R@1": 81.2,
+            "R@5": 94.3,
+            "R@10": 96.8,
+            "mAP": 63.9187744140625
+          },
+          "atlas_bc_pullback_i2t": {
+            "R@1": 82.8,
+            "R@5": 96.1,
+            "R@10": 98.9,
+            "mAP": 68.20404052734375
+          },
+          "atlas_bc_adjoint_t2i": {
+            "R@1": 62.78,
+            "R@5": 85.64,
+            "R@10": 91.24,
+            "mAP": 72.95701049804687
+          },
+          "global_m1_i2i_mv": {
+            "R@1": 97.8,
+            "R@5": 99.6,
+            "R@10": 99.8,
+            "mAP": 85.114306640625
+          },
+          "atlas_bc_i2i_mv": {
+            "R@1": 100.0,
+            "R@5": 100.0,
+            "R@10": 100.0,
+            "mAP": 99.53773193359375
+          },
+          "global_m1_t2i_mv": {
+            "R@1": 63.84,
+            "R@5": 84.22,
+            "R@10": 90.24,
+            "mAP": 59.813604736328124
+          },
+          "atlas_bc_t2i_mv": {
+            "R@1": 63.62,
+            "R@5": 81.46,
+            "R@10": 87.94,
+            "mAP": 63.91435668945312
+          }
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 35.3
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "mscoco5kc_clip_b16_lora",
+      "benchmark": "mscoco5kc",
+      "backbone_key": "clip_b16",
+      "base_model_id": "openai/clip-vit-base-patch16",
+      "model_type": "clip",
+      "param_mode": "lora",
+      "objective": "crossmodal_tcr",
+      "lr": 0.0003,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 512,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 79,
+        "_cond_02t": 3.0,
+        "_cond_t20": 6.0,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 889056,
+      "atlas_bytes": 57691312,
+      "files": {
+        "adapter.safetensors": {
+          "size": 889056,
+          "sha256": "80099fe1724747045a0daea03061d9b566222c0e5986f8f586ff81505315642c"
+        },
+        "atlas_transport.safetensors": {
+          "size": 57691312,
+          "sha256": "04f4ab3bad83b34a5309f482507eb65accaf56441479f05a15e9bd5410b5a6b3"
+        },
+        "config.json": {
+          "size": 787,
+          "sha256": "17b0dccfb5a2b511a733fb55cda7e3bead2e24120fe79150c78d2e3815912d47"
+        },
+        "eval_metrics.json": {
+          "size": 2005,
+          "sha256": "108d51c2d187a11e832486a42638829b2cb180de6c667c1a436decbf0427c700"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "mscoco5kc_clip_b16_lora",
+        "stream_pair_cos_end": 0.6138,
+        "source_only_eta0": {
+          "R@1": 99.18,
+          "R@5": 99.84,
+          "R@10": 99.92,
+          "mAP": 99.46346435546874
+        },
+        "oracle_reindexed": {
+          "R@1": 99.98,
+          "R@5": 100.0,
+          "R@10": 100.0,
+          "mAP": 99.99
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 98.02,
+          "R@5": 99.86,
+          "R@10": 99.94,
+          "mAP": 98.842294921875
+        },
+        "global_m1": {
+          "R@1": 99.46,
+          "R@5": 99.94,
+          "R@10": 100.0,
+          "mAP": 99.6895556640625
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 99.42,
+          "R@5": 99.96,
+          "R@10": 100.0,
+          "mAP": 99.67752319335938
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 99.76,
+          "R@5": 99.94,
+          "R@10": 99.98,
+          "mAP": 99.84678588867187
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 99.82,
+          "R@5": 99.96,
+          "R@10": 100.0,
+          "mAP": 99.88952514648437
+        },
+        "cross_modal": {
+          "source_only_i2t": {
+            "R@1": 50.62,
+            "R@5": 74.46,
+            "R@10": 82.88,
+            "mAP": 37.80275085449219
+          },
+          "global_m1_i2t": {
+            "R@1": 53.4,
+            "R@5": 77.04,
+            "R@10": 85.26,
+            "mAP": 38.96676513671875
+          },
+          "atlas_bc_pullback_i2t": {
+            "R@1": 55.42,
+            "R@5": 78.94,
+            "R@10": 86.64,
+            "mAP": 41.38309509277344
+          },
+          "atlas_bc_adjoint_t2i": {
+            "R@1": 33.388,
+            "R@5": 58.64,
+            "R@10": 69.496,
+            "mAP": 45.3698515625
+          },
+          "global_m1_i2i_mv": {
+            "R@1": 75.5,
+            "R@5": 89.98,
+            "R@10": 95.38,
+            "mAP": 82.16140747070312
+          },
+          "atlas_bc_i2i_mv": {
+            "R@1": 100.0,
+            "R@5": 100.0,
+            "R@10": 100.0,
+            "mAP": 100.0
+          },
+          "global_m1_t2i_mv": {
+            "R@1": 28.848,
+            "R@5": 52.144,
+            "R@10": 62.608,
+            "mAP": 40.09959289550781
+          },
+          "atlas_bc_t2i_mv": {
+            "R@1": 31.352,
+            "R@5": 56.296,
+            "R@10": 67.004,
+            "mAP": 43.276037353515626
+          }
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 88.9
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "roxford5kc_clip_b16_lora",
+      "benchmark": "roxford5kc",
+      "backbone_key": "clip_b16",
+      "base_model_id": "openai/clip-vit-base-patch16",
+      "model_type": "clip",
+      "param_mode": "lora",
+      "objective": "pure_visual_proto",
+      "lr": 8e-05,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 512,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 79,
+        "_cond_02t": 3.0,
+        "_cond_t20": 6.000000476837158,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 889056,
+      "atlas_bytes": 57691312,
+      "files": {
+        "adapter.safetensors": {
+          "size": 889056,
+          "sha256": "20e3fa5a920fd19a32c4ce3e3f2586df5a792728b5e54858d0a9d21cfe580d96"
+        },
+        "atlas_transport.safetensors": {
+          "size": 57691312,
+          "sha256": "8e32f9c7570e86f38d1f40c65c3a36c83c288e3ea5ddf2d9dea3209df787821d"
+        },
+        "config.json": {
+          "size": 805,
+          "sha256": "a935993b9bfd49be7cc2783485d4e81571a8b3fd5bc00cafe5bce2439953a983"
+        },
+        "eval_metrics.json": {
+          "size": 919,
+          "sha256": "f0e5d6641fdda55c571ed78dfc4673edf02587a24c7d194efb81c46bae023ea1"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "roxford5kc_clip_b16_lora",
+        "stream_pair_cos_end": 0.5002,
+        "source_only_eta0": {
+          "R@1": 62.86,
+          "R@5": 84.29,
+          "R@10": 85.71,
+          "mAP": 27.26
+        },
+        "oracle_reindexed": {
+          "R@1": 82.86,
+          "R@5": 91.43,
+          "R@10": 94.29,
+          "mAP": 49.68
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 67.14,
+          "R@5": 78.57,
+          "R@10": 81.43,
+          "mAP": 40.09
+        },
+        "global_m1": {
+          "R@1": 74.29,
+          "R@5": 84.29,
+          "R@10": 87.14,
+          "mAP": 41.71
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 75.71,
+          "R@5": 87.14,
+          "R@10": 92.86,
+          "mAP": 45.55
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 68.57,
+          "R@5": 84.29,
+          "R@10": 85.71,
+          "mAP": 34.2
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 68.57,
+          "R@5": 87.14,
+          "R@10": 94.29,
+          "mAP": 43.21
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 39.6
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "roxford5kc_dinov2_b14_lora",
+      "benchmark": "roxford5kc",
+      "backbone_key": "dinov2_b14",
+      "base_model_id": "facebook/dinov2-base",
+      "model_type": "dinov2",
+      "param_mode": "lora",
+      "objective": "pure_visual_proto",
+      "lr": 5e-05,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 768,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 79,
+        "_cond_02t": 2.334994077682495,
+        "_cond_t20": 4.461249828338623,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 888528,
+      "atlas_bytes": 129790136,
+      "files": {
+        "adapter.safetensors": {
+          "size": 888528,
+          "sha256": "1d48c0da5e7a3959076fc710f3b4de3edc765d2f815cf65eaab00fc45e0317bc"
+        },
+        "atlas_transport.safetensors": {
+          "size": 129790136,
+          "sha256": "19de36f31195f287f334ef68357a352ed148b46b01f0e06d0c1fddfd565476c2"
+        },
+        "config.json": {
+          "size": 817,
+          "sha256": "d2529d5f495e96a7ab9ad0e7599a0b06f3ac762cfec599a9262c1e3c2eb0cccf"
+        },
+        "eval_metrics.json": {
+          "size": 921,
+          "sha256": "5d2e2af3bc7721ec3c7955d7daf9b45e1fdd6f735bf4a6aff854af15ebaaae09"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "roxford5kc_dinov2_b14_lora",
+        "stream_pair_cos_end": 0.9704,
+        "source_only_eta0": {
+          "R@1": 90.0,
+          "R@5": 95.71,
+          "R@10": 95.71,
+          "mAP": 64.74
+        },
+        "oracle_reindexed": {
+          "R@1": 92.86,
+          "R@5": 95.71,
+          "R@10": 95.71,
+          "mAP": 67.56
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 92.86,
+          "R@5": 95.71,
+          "R@10": 95.71,
+          "mAP": 67.35
+        },
+        "global_m1": {
+          "R@1": 92.86,
+          "R@5": 95.71,
+          "R@10": 95.71,
+          "mAP": 67.57
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 92.86,
+          "R@5": 95.71,
+          "R@10": 95.71,
+          "mAP": 67.61
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 91.43,
+          "R@5": 95.71,
+          "R@10": 95.71,
+          "mAP": 66.85
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 92.86,
+          "R@5": 95.71,
+          "R@10": 95.71,
+          "mAP": 67.76
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 51.4
+      }
+    },
+    {
+      "atlas_bc_version": "1.0.0",
+      "checkpoint_name": "sopc_dinov2_b14_lora",
+      "benchmark": "sopc",
+      "backbone_key": "dinov2_b14",
+      "base_model_id": "facebook/dinov2-base",
+      "model_type": "dinov2",
+      "param_mode": "lora",
+      "objective": "pure_visual_proto",
+      "lr": 4e-05,
+      "batch_size": 64,
+      "lora_rank": 8,
+      "lora_alpha": 16.0,
+      "lora_last_n_layers": 6,
+      "seed": 42,
+      "atlas_config": {
+        "dim": 768,
+        "num_charts": 8,
+        "beta": 0.95,
+        "tau": 12.0,
+        "global_ridge": 0.05,
+        "local_ridge": 0.35,
+        "gamma": 0.65,
+        "kappa_max": 3.0,
+        "gamma_pullback": 1.0,
+        "kappa_pullback": 6.0,
+        "local_affine": false,
+        "center_cone": true,
+        "step": 177,
+        "_cond_02t": 1.64813232421875,
+        "_cond_t20": 2.1792430877685547,
+        "rel_ridge": 0.002,
+        "ns_steps": 20
+      },
+      "adapter_bytes": 888528,
+      "atlas_bytes": 129790136,
+      "files": {
+        "adapter.safetensors": {
+          "size": 888528,
+          "sha256": "4192d91fe9a27048789b994f693dc50f7179d2565c2015743d1e0a0865eedb6e"
+        },
+        "atlas_transport.safetensors": {
+          "size": 129790136,
+          "sha256": "6f74a7f72e38552c1e50b35fc39840f403ade8d45817826af96a7a529375ed76"
+        },
+        "config.json": {
+          "size": 806,
+          "sha256": "3aef73bdaf09a9e041f84bb28be1ec3930be1fa4f1cf4790ed98cb04f9e7cbec"
+        },
+        "eval_metrics.json": {
+          "size": 1255,
+          "sha256": "1a4d51778c1dd3412d41616b5e04cff1554aaa804734ee59e3b78a68fa3c38ce"
+        }
+      },
+      "metrics": {
+        "checkpoint_name": "sopc_dinov2_b14_lora",
+        "stream_pair_cos_end": 0.9667,
+        "source_only_eta0": {
+          "R@1": 56.295838119643015,
+          "R@5": 68.7284616064328,
+          "R@10": 73.14659362021737,
+          "mAP": 35.870591147034226
+        },
+        "oracle_reindexed": {
+          "R@1": 58.34585137403906,
+          "R@5": 70.72545727666342,
+          "R@10": 75.01988159406203,
+          "mAP": 37.69749476840747
+        },
+        "nocomp_zt_vs_z0": {
+          "R@1": 57.87752938057789,
+          "R@5": 70.60174958027746,
+          "R@10": 74.93151895378634,
+          "mAP": 37.702469801727915
+        },
+        "global_m1": {
+          "R@1": 58.15145356543253,
+          "R@5": 70.85800123707696,
+          "R@10": 75.08173544225501,
+          "mAP": 37.76862827134847
+        },
+        "atlas_bc_adjoint": {
+          "R@1": 58.15145356543253,
+          "R@5": 70.82265618096669,
+          "R@10": 75.10824423433772,
+          "mAP": 37.79735334287992
+        },
+        "atlas_bc_pullback_t20": {
+          "R@1": 58.09843598126712,
+          "R@5": 70.55756826013962,
+          "R@10": 74.76362993726252,
+          "mAP": 37.49041547621056
+        },
+        "atlas_bc_forward_02t": {
+          "R@1": 58.29283378987364,
+          "R@5": 70.98170893346293,
+          "R@10": 75.1700980825307,
+          "mAP": 37.831453102747545
+        },
+        "roundtrip_verified": true,
+        "roundtrip_adj_max_abs_diff": 0.0,
+        "roundtrip_t20_max_abs_diff": 0.0,
+        "elapsed_sec": 241.5
+      }
+    }
+  ],
+  "run_meta": {
+    "timestamp_utc": "2026-12-11T10:20:49+00:00",
+    "git_commit": "a5d10f4",
+    "seed": 42,
+    "cmd": "export_hf_checkpoints.py --docs_only",
+    "python_version": "3.11.14",
+    "torch_version": "2.9.1+cu130",
+    "cuda_version": "13.0",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_power_limit_w": 270.0,
+    "gpu_max_sm_clock_mhz": 2130,
+    "gpu_app_sm_clock_mhz": null,
+    "gpu_current_sm_clock_mhz": 210
+  }
+}

@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install CPU dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install --index-url https://download.pytorch.org/whl/cpu torch torchvision
+          pip install -r requirements.txt pytest
+          pip install --no-deps -e .
+
+      - name: Check shell script syntax
+        run: bash -n reproduce_all.sh
+
+      - name: Run CPU unit and repository hygiene tests
+        run: pytest -v
+
+      - name: Run live theorem verification
+        run: python3 scripts/verify_theorems.py
+
+      - name: Run fast reproduction and paper number verification
+        run: |
+          NO_TQDM=1 ./reproduce_all.sh fast
+          python3 scripts/verify_paper_numbers.py --strict
+          test -z "$(git status --porcelain)"

@@ -1,0 +1,30 @@
+# Byte-compiled / Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Unpublished manuscript drafts (kept local)
+paper/
+
+# Large model/transport weights hosted on Hugging Face Hub (Sanicee/ATLAS-BC)
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Local datasets, pretrained weights, logs & OS files
+data/
+models/
+outputs/metrics.jsonl
+*.pdf
+*.log
+.DS_Store
+
+# Secrets & local tooling
+secrets.env
+.env

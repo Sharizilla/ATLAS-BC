@@ -1,0 +1,61 @@
+[build-system]
+requires = ["setuptools>=77.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-bc"
+version = "1.0.0"
+description = "Adjoint Transport via Locally Regularized Atlas for Streaming Backward-Compatible Image Retrieval"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  {name = "Hao Chen"}
+]
+keywords = [
+  "backward-compatible-retrieval",
+  "image-retrieval",
+  "test-time-adaptation",
+  "adjoint-duality",
+  "polar-decomposition",
+  "vector-search",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "torch>=2.4.0,<3.0",
+  "torchvision>=0.19.0,<1.0",
+  "transformers>=4.45.0,<6.0",
+  "huggingface-hub>=0.25.0,<3.0",
+  "safetensors>=0.4.0,<1.0",
+  "pyarrow>=18.0.0,<28.0",
+  "numpy>=1.26.0,<3.0",
+  "scipy>=1.13.0,<2.0",
+  "pillow>=10.4.0,<13.0",
+  "matplotlib>=3.9.0,<4.0",
+  "pyyaml>=6.0.1,<7.0",
+  "tqdm>=4.66.0,<5.0",
+]
+
+[project.optional-dependencies]
+ann = ["faiss-cpu>=1.8.0,<2.0"]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://huggingface.co/Sanicee/ATLAS-BC"
+Repository = "https://github.com/Sharizilla/ATLAS-BC"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["core*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

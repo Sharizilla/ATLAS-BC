@@ -1,0 +1,15 @@
+# ATLAS-BC Open-Source Python Dependencies (Tested on Python 3.11 + CUDA 13.0 / RTX 3090)
+torch>=2.4.0,<3.0
+torchvision>=0.19.0,<1.0
+transformers>=4.45.0,<6.0
+huggingface-hub>=0.25.0,<3.0
+safetensors>=0.4.0,<1.0
+pyarrow>=18.0.0,<28.0
+numpy>=1.26.0,<3.0
+scipy>=1.13.0,<2.0
+pillow>=10.4.0,<13.0
+matplotlib>=3.9.0,<4.0
+pyyaml>=6.0.1,<7.0
+tqdm>=4.66.0,<5.0
+# Optional dependency for real 1M approximate nearest-neighbor (IVF-Flat / IVF-PQ / HNSW) benchmarks:
+faiss-cpu>=1.8.0,<2.0

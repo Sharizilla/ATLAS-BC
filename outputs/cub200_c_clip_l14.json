@@ -1,0 +1,310 @@
+{
+  "benchmark": "cub200_c_clip_l14",
+  "objective": "zeroshot_sar",
+  "param_mode": "lora",
+  "lr": 3e-05,
+  "num_charts": null,
+  "tau": null,
+  "lambda_reg": null,
+  "stream_steps": 182,
+  "stream_pair_cos_start": 0.999980092048645,
+  "stream_pair_cos_end": 0.6929371953010559,
+  "stream_pair_cos_min": 0.6860431432723999,
+  "elapsed_sec": 413.9,
+  "peak_vram_mb": 2928.8,
+  "folding_diagnostics": {
+    "valid_charts": 8.0,
+    "raw_pair_cos": 0.6970859169960022,
+    "global_polar_cos": 0.8987671732902527,
+    "oracle_piecewise_cos": 0.9388262979483086,
+    "nonrigid_cos_gap": 0.040059124658055945,
+    "anisotropy_sigma_rot": 0.7231758272905237
+  },
+  "i2i_query_to_legacy_t20": {
+    "source_only_eta0": {
+      "R@1": 63.824646185709355,
+      "R@5": 87.29720400414222,
+      "R@10": 93.01001035554022,
+      "mAP": 36.92655290123673
+    },
+    "oracle_reindexed_t_vs_t": {
+      "R@1": 77.11425612702796,
+      "R@5": 93.02726958923024,
+      "R@10": 95.73696927856403,
+      "mAP": 56.45222556891423
+    },
+    "nocomp_zt_vs_z0": {
+      "R@1": 70.08974801518812,
+      "R@5": 90.31756989989644,
+      "R@10": 95.11563686572316,
+      "mAP": 47.119327607054444
+    },
+    "global_m1": {
+      "R@1": 73.73144632378322,
+      "R@5": 91.69830859509838,
+      "R@10": 95.52985847428374,
+      "mAP": 50.93741583174
+    },
+    "global_affine": {
+      "R@1": 66.41353123921297,
+      "R@5": 89.2129789437349,
+      "R@10": 94.32171211598205,
+      "mAP": 39.51690694896526
+    },
+    "global_affine_adjoint": {
+      "R@1": 73.88677942699344,
+      "R@5": 91.57749395926821,
+      "R@10": 95.58163617535381,
+      "mAP": 53.20503569324139
+    },
+    "drift_adapter_mlp": {
+      "R@1": 66.2064204349327,
+      "R@5": 88.72972040041422,
+      "R@10": 93.76941663790127,
+      "mAP": 38.19264210130496
+    },
+    "naive_piecewise": {
+      "R@1": 72.85122540559199,
+      "R@5": 91.12875388332758,
+      "R@10": 95.18467380048325,
+      "mAP": 49.527203497657865
+    },
+    "atlas_shrinkage_polar": {
+      "R@1": 73.576113220573,
+      "R@5": 91.76734552985847,
+      "R@10": 95.37452537107353,
+      "mAP": 50.53401284683644
+    },
+    "atlas_fullpolar_cond": {
+      "R@1": 66.9313082499137,
+      "R@5": 89.7134967207456,
+      "R@10": 94.49430445288229,
+      "mAP": 40.10659199070428
+    },
+    "atlas_fullpolar_cond_adjoint": {
+      "R@1": 74.5771487745944,
+      "R@5": 92.09527096996894,
+      "R@10": 95.82326544701415,
+      "mAP": 54.031207736788595
+    },
+    "atlas_fullpolar_unclamped": {
+      "R@1": 66.89678978253366,
+      "R@5": 89.67897825336556,
+      "R@10": 94.51156368657232,
+      "mAP": 40.01264377919237
+    },
+    "atlas_fullpolar_unclamped_adjoint": {
+      "R@1": 73.52433551950294,
+      "R@5": 91.71556782878841,
+      "R@10": 95.40904383845357,
+      "mAP": 53.413981028495265
+    }
+  },
+  "i2i_legacy_to_current_02t": {
+    "global_m1": {
+      "R@1": 73.73144632378322,
+      "R@5": 91.69830859509838,
+      "R@10": 95.52985847428374,
+      "mAP": 50.937445854210715
+    },
+    "global_affine": {
+      "R@1": 75.49188816016569,
+      "R@5": 92.85467725232999,
+      "R@10": 95.99585778391439,
+      "mAP": 54.36883938900964
+    },
+    "drift_adapter_mlp": {
+      "R@1": 70.08974801518812,
+      "R@5": 90.31756989989644,
+      "R@10": 95.11563686572316,
+      "mAP": 47.119327607054444
+    },
+    "naive_piecewise": {
+      "R@1": 73.38626164998274,
+      "R@5": 91.57749395926821,
+      "R@10": 95.34000690369348,
+      "mAP": 50.53177380257324
+    },
+    "atlas_shrinkage_polar": {
+      "R@1": 73.74870555747324,
+      "R@5": 91.68104936140836,
+      "R@10": 95.32274767000345,
+      "mAP": 51.23979530953357
+    },
+    "atlas_fullpolar_cond": {
+      "R@1": 75.69899896444598,
+      "R@5": 92.76838108387987,
+      "R@10": 95.8577839143942,
+      "mAP": 54.28212290596954
+    },
+    "atlas_fullpolar_unclamped": {
+      "R@1": 75.80255436658612,
+      "R@5": 93.01001035554022,
+      "R@10": 96.03037625129444,
+      "mAP": 54.984802519982956
+    }
+  },
+  "multi_version_stream_index": {
+    "nocomp_mv": {
+      "R@1": 82.25750776665517,
+      "R@5": 93.80393510528133,
+      "R@10": 96.89333793579566,
+      "mAP": 18.117431809172203
+    },
+    "global_m1": {
+      "R@1": 99.41318605453918,
+      "R@5": 99.96548153261995,
+      "R@10": 100.0,
+      "mAP": 25.326765097952894
+    },
+    "global_affine": {
+      "R@1": 100.0,
+      "R@5": 100.0,
+      "R@10": 100.0,
+      "mAP": 28.705967727676935
+    },
+    "drift_adapter_mlp": {
+      "R@1": 100.0,
+      "R@5": 100.0,
+      "R@10": 100.0,
+      "mAP": 28.762187437637536
+    },
+    "naive_piecewise": {
+      "R@1": 99.93096306523991,
+      "R@5": 99.98274076630997,
+      "R@10": 100.0,
+      "mAP": 25.913144507653392
+    },
+    "atlas_shrinkage_polar": {
+      "R@1": 99.93096306523991,
+      "R@5": 100.0,
+      "R@10": 100.0,
+      "mAP": 27.198000385467456
+    },
+    "atlas_fullpolar_cond": {
+      "R@1": 100.0,
+      "R@5": 100.0,
+      "R@10": 100.0,
+      "mAP": 28.841501538161783
+    },
+    "atlas_fullpolar_unclamped": {
+      "R@1": 100.0,
+      "R@5": 100.0,
+      "R@10": 100.0,
+      "mAP": 28.853111806967608
+    }
+  },
+  "cross_modal_eval": {},
+  "per_domain_t20": {},
+  "boundary_tearing": {
+    "global_m1": {
+      "align_pair_cos": 0.8815191388130188,
+      "within_chart_cos_err": 0.26237061619758606,
+      "cross_chart_cos_err": 0.3742113411426544,
+      "cross_chart_p95_err": 0.5016511678695679,
+      "boundary_tearing_ratio": 1.4262700090655096
+    },
+    "global_affine": {
+      "align_pair_cos": 0.9866749048233032,
+      "within_chart_cos_err": 0.020782146602869034,
+      "cross_chart_cos_err": 0.021839095279574394,
+      "cross_chart_p95_err": 0.05641794949769974,
+      "boundary_tearing_ratio": 1.0508584939228292
+    },
+    "drift_adapter_mlp": {
+      "align_pair_cos": 0.9726906418800354,
+      "within_chart_cos_err": 0.03853938728570938,
+      "cross_chart_cos_err": 0.03447788208723068,
+      "cross_chart_p95_err": 0.08110824972391129,
+      "boundary_tearing_ratio": 0.8946141730700341
+    },
+    "naive_piecewise": {
+      "align_pair_cos": 0.911293625831604,
+      "within_chart_cos_err": 0.2561350464820862,
+      "cross_chart_cos_err": 0.2628065347671509,
+      "cross_chart_p95_err": 0.37711232900619507,
+      "boundary_tearing_ratio": 1.0260467607876975
+    },
+    "atlas_shrinkage_polar": {
+      "align_pair_cos": 0.9230851531028748,
+      "within_chart_cos_err": 0.2505618929862976,
+      "cross_chart_cos_err": 0.2666179835796356,
+      "cross_chart_p95_err": 0.3810959756374359,
+      "boundary_tearing_ratio": 1.0640803372052112
+    },
+    "atlas_fullpolar_cond": {
+      "align_pair_cos": 0.9860648512840271,
+      "within_chart_cos_err": 0.022958459332585335,
+      "cross_chart_cos_err": 0.024444274604320526,
+      "cross_chart_p95_err": 0.06110238656401634,
+      "boundary_tearing_ratio": 1.0647175513918892
+    },
+    "atlas_fullpolar_unclamped": {
+      "align_pair_cos": 0.986644983291626,
+      "within_chart_cos_err": 0.02250666916370392,
+      "cross_chart_cos_err": 0.023973342031240463,
+      "cross_chart_p95_err": 0.059705816209316254,
+      "boundary_tearing_ratio": 1.065166145059875
+    }
+  },
+  "atlas_polar_diagnostics": {
+    "orth_err_glob": 2.2933929813007126e-06,
+    "orth_err_local_max": 1.6071452364485594e-06,
+    "max_local_dev_spec": 0.4157241880893707,
+    "mean_local_dev_rms": 0.045068969241323996,
+    "max_pairwise_chart_diff_spec": 0.6211183071136475,
+    "cone_mean_norm": 0.8262081742286682,
+    "local_displacement_lipschitz_upper_bound": 30.741451990066402,
+    "lipschitz_upper_bound": 31.741451990066402
+  },
+  "atlas_fullpolar_cond_diagnostics": {
+    "global_cond_02t": 3.0,
+    "global_cond_t20": 5.304257869720459,
+    "gamma": 0.65,
+    "kappa_max": 3.0,
+    "mean_local_dev_rms": 0.044302235793254936,
+    "max_local_dev_spec": 0.44077470898628235,
+    "max_local_dev_spec_t20": 0.23420360684394836,
+    "max_pairwise_chart_diff_spec": 0.46004894375801086,
+    "max_pairwise_chart_diff_spec_t20": 0.21621745824813843,
+    "cone_mean_norm": 0.8262081742286682,
+    "local_displacement_lipschitz_upper_bound": 16.323533580395733,
+    "local_lipschitz_uncentered_bound": 3.2010683715343475,
+    "local_lipschitz_upper_bound": 17.323533580395733,
+    "composed_t02_lipschitz_upper_bound": 33.76592435077522,
+    "composed_q_adj_lipschitz_upper_bound": 457.3089778290532,
+    "composed_t20_lipschitz_upper_bound": 58.63043975312422
+  },
+  "atlas_fullpolar_unclamped_diagnostics": {
+    "global_cond_02t": 10.945199012756348,
+    "global_cond_t20": 21.654541015625,
+    "gamma": 1.0,
+    "kappa_max": 100.0,
+    "mean_local_dev_rms": 0.024665049426554703,
+    "max_local_dev_spec": 0.12913447618484497,
+    "max_local_dev_spec_t20": 0.07489857822656631,
+    "max_pairwise_chart_diff_spec": 0.15610112249851227,
+    "max_pairwise_chart_diff_spec_t20": 0.09784290939569473,
+    "cone_mean_norm": 0.8262081742286682,
+    "local_displacement_lipschitz_upper_bound": 5.518379515956869,
+    "local_lipschitz_uncentered_bound": 1.0657412111759186,
+    "local_lipschitz_upper_bound": 6.518379515956869,
+    "composed_t02_lipschitz_upper_bound": 18.756562989161836,
+    "composed_q_adj_lipschitz_upper_bound": 1479.2958323599196,
+    "composed_t20_lipschitz_upper_bound": 102.47759486386137
+  },
+  "run_meta": {
+    "timestamp_utc": "2026-12-11T00:15:44+00:00",
+    "git_commit": "a0dc150",
+    "seed": 42,
+    "cmd": "run_extended_benchmarks.py --blocks vitl14 --no-tqdm",
+    "python_version": "3.11.14",
+    "torch_version": "2.9.1+cu130",
+    "cuda_version": "13.0",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_power_limit_w": 270.0,
+    "gpu_max_sm_clock_mhz": 2130,
+    "gpu_app_sm_clock_mhz": null,
+    "gpu_current_sm_clock_mhz": 1650
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "benchmark": "roxford5k_c_dinov2_b14",
+  "model_type": "dinov2",
+  "num_gallery": 4993,
+  "num_queries": 70,
+  "num_stream": 4993,
+  "lr": 5e-05,
+  "stream_steps": 79,
+  "stream_pair_cos_start": 0.9999499320983887,
+  "stream_pair_cos_end": 0.9705005884170532,
+  "elapsed_sec": 140.4,
+  "peak_vram_mb": 2481.2,
+  "folding_diagnostics": {
+    "valid_charts": 5.0,
+    "raw_pair_cos": 0.9416092038154602,
+    "global_polar_cos": 0.9859641194343567,
+    "oracle_piecewise_cos": 0.9910529136657715,
+    "nonrigid_cos_gap": 0.005088794231414839,
+    "anisotropy_sigma_rot": 1.3890042399385827
+  },
+  "i2i_query_to_legacy_t20": {
+    "source_only_eta0": {
+      "R@1": 90.0,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 64.74
+    },
+    "oracle_reindexed_t_vs_t": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.58
+    },
+    "nocomp_zt_vs_z0": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.37
+    },
+    "global_m1": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.58
+    },
+    "global_affine": {
+      "R@1": 91.43,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 66.98
+    },
+    "global_affine_adjoint": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.54
+    },
+    "drift_adapter_mlp": {
+      "R@1": 91.43,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 66.18
+    },
+    "naive_piecewise": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.33
+    },
+    "atlas_shrinkage_polar": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.39
+    },
+    "atlas_fullpolar_cond": {
+      "R@1": 91.43,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 66.85
+    },
+    "atlas_fullpolar_cond_adjoint": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.63
+    },
+    "atlas_fullpolar_unclamped": {
+      "R@1": 91.43,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 66.85
+    },
+    "atlas_fullpolar_unclamped_adjoint": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.47
+    }
+  },
+  "i2i_legacy_to_current_02t": {
+    "global_m1": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.58
+    },
+    "global_affine": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.91
+    },
+    "drift_adapter_mlp": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.37
+    },
+    "naive_piecewise": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.69
+    },
+    "atlas_shrinkage_polar": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.47
+    },
+    "atlas_fullpolar_cond": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.79
+    },
+    "atlas_fullpolar_unclamped": {
+      "R@1": 92.86,
+      "R@5": 95.71,
+      "R@10": 95.71,
+      "mAP": 67.8
+    }
+  },
+  "boundary_tearing": {
+    "global_m1": {
+      "align_pair_cos": 0.964570164680481,
+      "within_chart_cos_err": 0.12002644687891006,
+      "cross_chart_cos_err": 0.08955202996730804,
+      "cross_chart_p95_err": 0.21466541290283203,
+      "boundary_tearing_ratio": 0.7461024823775175
+    },
+    "global_affine": {
+      "align_pair_cos": 0.9839407801628113,
+      "within_chart_cos_err": 0.04496806114912033,
+      "cross_chart_cos_err": 0.03700053691864014,
+      "cross_chart_p95_err": 0.08636200428009033,
+      "boundary_tearing_ratio": 0.8228181507746403
+    },
+    "drift_adapter_mlp": {
+      "align_pair_cos": 0.9792054295539856,
+      "within_chart_cos_err": 0.021534359082579613,
+      "cross_chart_cos_err": 0.025715550407767296,
+      "cross_chart_p95_err": 0.0639512911438942,
+      "boundary_tearing_ratio": 1.1941637226886446
+    },
+    "naive_piecewise": {
+      "align_pair_cos": 0.9522844552993774,
+      "within_chart_cos_err": 0.11561859399080276,
+      "cross_chart_cos_err": 0.0734763965010643,
+      "cross_chart_p95_err": 0.1896028369665146,
+      "boundary_tearing_ratio": 0.6355067464919112
+    },
+    "atlas_shrinkage_polar": {
+      "align_pair_cos": 0.9707979559898376,
+      "within_chart_cos_err": 0.11613282561302185,
+      "cross_chart_cos_err": 0.07684098929166794,
+      "cross_chart_p95_err": 0.19799286127090454,
+      "boundary_tearing_ratio": 0.6616646834006925
+    },
+    "atlas_fullpolar_cond": {
+      "align_pair_cos": 0.9849633574485779,
+      "within_chart_cos_err": 0.04583972319960594,
+      "cross_chart_cos_err": 0.03645402565598488,
+      "cross_chart_p95_err": 0.08613830804824829,
+      "boundary_tearing_ratio": 0.7952496898213873
+    },
+    "atlas_fullpolar_unclamped": {
+      "align_pair_cos": 0.9849633574485779,
+      "within_chart_cos_err": 0.04583972319960594,
+      "cross_chart_cos_err": 0.03645402565598488,
+      "cross_chart_p95_err": 0.08613830804824829,
+      "boundary_tearing_ratio": 0.7952496898213873
+    }
+  },
+  "atlas_fullpolar_cond_diagnostics": {
+    "global_cond_02t": 2.3330562114715576,
+    "global_cond_t20": 4.457728385925293,
+    "gamma": 0.65,
+    "kappa_max": 3.0,
+    "mean_local_dev_rms": 0.02463956677947339,
+    "max_local_dev_spec": 0.2530677318572998,
+    "max_pairwise_chart_diff_spec": 0.2584865689277649,
+    "cone_mean_norm": 0.29610180854797363,
+    "local_lipschitz_uncentered_bound": 1.8039871454238892,
+    "local_lipschitz_upper_bound": 3.4563968956491506,
+    "local_displacement_lipschitz_upper_bound": 2.4563968956491506
+  },
+  "run_meta": {
+    "timestamp_utc": "2026-12-09T14:56:20+00:00",
+    "git_commit": "fe4421f",
+    "seed": 42,
+    "cmd": "run_extended_benchmarks.py --data_root ~/work/datasets/retrieval --blocks mscoco roxford sop vitl14 --overwrite",
+    "python_version": "3.11.14",
+    "torch_version": "2.9.1+cu130",
+    "cuda_version": "13.0",
+    "gpu_name": "NVIDIA GeForce RTX 3090",
+    "gpu_power_limit_w": 270.0,
+    "gpu_max_sm_clock_mhz": 2130
+  }
+}

@@ -1,0 +1,46 @@
+# Exact verified single-GPU (NVIDIA RTX 3090, Python 3.11) lockfile for ATLAS-BC v1.0.0.
+# Includes all direct dependencies and core scientific/ML transitive pins.
+# Use `pip install -r requirements-lock.txt` to reproduce paper BF16 trajectories within <=0.02 pp mAP.
+# For broader hardware/CUDA compatibility (e.g., newer PyTorch 2.10+ / CUDA 13.2+), use `requirements.txt`.
+--extra-index-url https://download.pytorch.org/whl/cu130
+
+# Direct dependencies
+torch==2.9.1+cu130; sys_platform == "linux"
+torch==2.9.1; sys_platform != "linux"
+torchvision==0.24.1+cu130; sys_platform == "linux"
+torchvision==0.24.1; sys_platform != "linux"
+transformers==5.26.0
+safetensors==0.8.0
+huggingface_hub==2.5.0
+pyarrow==26.0.1
+numpy==2.3.5
+scipy==1.17.1
+Pillow==12.0.0
+tqdm==4.70.1
+PyYAML==6.0.4
+matplotlib==3.11.2
+faiss-cpu==1.16.1
+certifi==2025.11.12
+
+# Core scientific/ML cross-platform transitive pins
+tokenizers==0.23.3
+sympy==1.14.0
+mpmath==1.3.0
+networkx==3.6.1
+fsspec==2025.12.0
+filelock==3.20.0
+jinja2==3.1.6
+MarkupSafe==2.1.5
+packaging==25.0
+regex==2025.11.3
+requests==2.32.5
+urllib3==2.6.2
+idna==3.21
+charset-normalizer==3.4.4
+typing_extensions==4.16.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+pyparsing==3.3.3
+python-dateutil==2.9.0.post0
+contourpy==1.3.3
